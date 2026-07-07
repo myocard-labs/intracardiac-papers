@@ -1,0 +1,40 @@
+% !TEX program = pdflatex
+% Main manuscript --- Phase 1.5 (synthetic-realism) paper.
+% Methodology basics + headline results. Full recreate-it detail lives in appendix.tex.
+\documentclass[11pt]{article}
+\usepackage{myocard-labs}
+
+\title{\bfseries Deep-Learning Characterisation of Atrial Fibrotic Substrate from
+Synthetic and In-Vivo Intracardiac Electrograms\\[0.3em]
+\large\textnormal{[working title --- Phase 1.5]}}
+
+\author[1]{Daniel A.\ Klein}
+\affil[1]{\textit{[affiliation --- fill at writing time]}}
+
+\date{Draft compiled \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+% TODO (post-Phase-1.5): replace with a ~250-word unstructured abstract.
+Placeholder abstract, replaced at authoring time. The paper characterises atrial
+fibrotic substrate from intracardiac electrograms with a convolutional-transformer
+classifier trained on synthetic electrograms and evaluated against the PhysioNet
+Intracardiac Atrial Fibrillation Database, then reports the sim-to-real gap between
+synthetic and real feature distributions.
+\end{abstract}
+
+\keywords{atrial fibrillation, fibrosis, intracardiac electrogram, deep learning,
+synthetic data, sim-to-real}
+
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusions}
+
+\printbibliography{}
+
+\end{document}

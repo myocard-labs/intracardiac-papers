@@ -1,0 +1,61 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{myocard-labs}[2026/07/07 v0.1 myocard-labs biomedical house style]
+
+%% ------------------------------------------------------------------------
+%%  myocard-labs house style --- venue-neutral biomedical / physiology.
+%%
+%%  A package on top of `article`, capturing the common-denominator look of
+%%  the physiology / biomedical-engineering journals audited for this repo
+%%  (Frontiers in Physiology, PLOS ONE, Computers in Biology and Medicine):
+%%  single column, numbered IMRaD sections, unstructured abstract, and
+%%  numeric citations in order of appearance (Vancouver-style).
+%%
+%%  Not tied to any one journal --- swap `\documentclass{article}` for a real
+%%  journal class later and drop/keep this package as that class requires.
+%% ------------------------------------------------------------------------
+
+%% --- page geometry + fonts ---
+\RequirePackage[a4paper,margin=1in]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{lmodern}
+\RequirePackage{microtype}
+\linespread{1.05}
+
+%% --- math ---
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{siunitx}
+
+%% --- floats: figures + tables ---
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{caption}
+\RequirePackage{subcaption}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\graphicspath{{figures/}}   %% figures live alongside each paper
+
+%% --- lists ---
+\RequirePackage{enumitem}
+
+%% --- author / affiliation block (journal-style) ---
+\RequirePackage{authblk}
+\renewcommand\Authfont{\normalsize\bfseries}
+\renewcommand\Affilfont{\small\normalfont}
+\setlength{\affilsep}{0.25em}
+
+%% --- bibliography: numeric, cited-order (biomedical / Vancouver) ---
+\RequirePackage{csquotes}
+\RequirePackage[backend=biber,style=numeric-comp,sorting=none,%
+                giveninits=true,maxbibnames=99]{biblatex}
+\addbibresource{shared.bib}
+
+%% --- links + cross references (cleveref must come after hyperref) ---
+\RequirePackage[hidelinks]{hyperref}
+\RequirePackage{cleveref}
+
+%% --- small conveniences ---
+%% Keywords line under the abstract, journal-style.
+\newcommand{\keywords}[1]{%
+  \par\medskip\noindent{\small\textbf{Keywords:}\ #1}\par}
+
+\endinput

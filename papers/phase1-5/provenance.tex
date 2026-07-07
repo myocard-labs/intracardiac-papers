@@ -1,0 +1,34 @@
+%% Software + data provenance for the phase1-5 paper.
+%% \input by appendix.tex. Records the exact component versions and data used to
+%% produce the results, so the appendix carries everything needed to recreate them.
+%% This is the LaTeX-repo substitute for a regeneration script: we record what
+%% produced the results rather than shipping Python tooling into a LaTeX repo.
+%% Fill the TODOs at writing time (post-Phase-1.5).
+
+\providecommand{\provTODO}{\textit{[to be filled in at writing time]}}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Software provenance --- \texttt{myocard-labs} component versions used to
+  produce the results in this paper, installed from tagged GitHub releases.}\label{tab:provenance-software}
+  \begin{tabular}{lll}
+    \toprule
+    Component & Version & Role \\
+    \midrule
+    \texttt{myocard-egm-contracts}   & v0.5.2      & data-format schemas + validators \\
+    \texttt{myocard-egm-data}        & v0.4.2      & bank / record / phase I/O \\
+    \texttt{myocard-egm-signal}      & \provTODO{} & shared DSP primitives \\
+    \texttt{myocard-egm-features}    & v0.1.1      & per-trace feature extraction \\
+    \texttt{synthetic-egm-pipeline}  & \provTODO{} & synthetic EGM bank generation \\
+    \texttt{iafdb-pipeline}          & \provTODO{} & PhysioNet IAFDB ingestion + noise \\
+    \texttt{myocard-egm-classifier}  & v0.4.0      & training / evaluation / export \\
+    \texttt{myocard-egm-studio}      & v0.1.0      & figure rendering (\texttt{egm-studio-render}) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Data.} \provTODO{} --- the synthetic training/validation banks and the IAFDB
+evaluation bank are referenced by their stable ids. Bank hosting is not yet finalised
+(leaning toward HuggingFace Datasets); until then, banks are regenerated from the pinned
+producer versions above. Record the exact bank ids and hosting location here at writing
+time.

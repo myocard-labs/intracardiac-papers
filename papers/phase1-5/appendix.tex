@@ -1,0 +1,45 @@
+% !TEX program = pdflatex
+% Appendix / supplementary material --- Phase 1.5 paper.
+% The nitty-gritty: everything needed to recreate the main paper's results and
+% conclusions (exact configs, hyperparameters, preprocessing, software/data provenance).
+\documentclass[11pt]{article}
+\usepackage{myocard-labs}
+
+\title{\bfseries Appendix\\[0.3em]
+\large\textnormal{Deep-Learning Characterisation of Atrial Fibrotic Substrate ---
+supplementary material [Phase 1.5]}}
+
+\author[1]{Daniel A.\ Klein}
+\affil[1]{\textit{[affiliation --- fill at writing time]}}
+
+\date{Draft compiled \today}
+
+\begin{document}
+\maketitle
+
+\noindent This appendix accompanies the main paper. Where the main text keeps the
+methodology and results at a level a reader can follow, this document records the full
+detail --- exact configurations, hyperparameters, preprocessing, and software/data
+provenance --- so the results and conclusions can be recreated end to end.
+
+\section{Software and data provenance}\label{app:provenance}
+\input{provenance}
+
+\section{Full data-generation detail}\label{app:data}
+% TODO: synthetic simulation parameters (tissue, fibrosis density, electrode geometry),
+% IAFDB ingestion + noise-mixing configuration, exact bank ids.
+\emph{Placeholder.}
+
+\section{Full model and training detail}\label{app:model}
+% TODO: architecture, hyperparameters, patient-aware splits, optimisation, calibration.
+\emph{Placeholder.}
+
+\section{Supplementary results}\label{app:results}
+% TODO: additional figures/tables not in the main text.
+\emph{Placeholder.}
+
+\section{Reproduction}\label{app:repro}
+% TODO: step-by-step recreation using the pinned component versions in \cref{app:provenance}.
+\emph{Placeholder.}
+
+\end{document}
