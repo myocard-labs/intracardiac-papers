@@ -1,0 +1,24 @@
+\section{Materials and Methods}\label{sec:methods}
+
+\subsection{Datasets}\label{sec:methods-data}
+% TODO: synthetic EGM generation (Finitewave-driven) + the PhysioNet IAFDB in-vivo
+% source. Note IAFDB carries no fibrosis ground truth.
+\emph{Placeholder.} Synthetic electrograms come from monodomain simulation, and the
+in-vivo source is the PhysioNet IAFDB, which carries no fibrosis ground truth.
+Comparable simulation methodology appears in \textcite{okenov2024}.
+
+\subsection{Signal processing and features}\label{sec:methods-features}
+\emph{Placeholder.}
+
+\subsection{Model}\label{sec:methods-model}
+% TODO: 1D convolutional-transformer classifier (MobileViT-style backbone).
+\emph{Placeholder.} The classifier uses a lightweight convolution-transformer backbone
+in the spirit of \textcite{mehta2022mobilevit}.
+
+\subsection{Training}\label{sec:methods-training}
+\emph{Placeholder.}
+
+\subsection{Evaluation}\label{sec:methods-eval}
+% TODO: metrics + probability calibration; sim-to-real diagnostics on IAFDB.
+\emph{Placeholder.} Predicted probabilities are calibrated following
+\textcite{guo2017}.

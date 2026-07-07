@@ -1,0 +1,33 @@
+# --- LaTeX build artifacts ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.lof
+*.lot
+*.toc
+*.out
+*.run.xml
+*.synctex.gz
+*.xdv
+*.nav
+*.snm
+*.vrb
+# latexindent
+*.bak[0-9]*
+indent.log
+
+# --- built paper PDFs (rebuild with latexmk; figures/*.pdf ARE tracked) ---
+/papers/*/main.pdf
+/papers/*/appendix.pdf
+
+# --- per-session venvs (org convention; none expected in a LaTeX repo) ---
+.venv*/
+
+# --- editor / OS (never commit IDE config; guidance lives in intracardiac-platform/docs) ---
+.vscode/
+.idea/
+.DS_Store
